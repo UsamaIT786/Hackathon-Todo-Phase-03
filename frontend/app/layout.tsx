@@ -22,17 +22,17 @@ export const metadata: Metadata = {
     template: '%s | TodoApp',
   },
   description:
-    'A stunning, cinematic task management application with beautiful animations and dark mode.',
-  keywords: ['todo', 'tasks', 'productivity', 'task management', 'dark mode'],
-  authors: [{ name: 'TodoApp Team' }],
-  creator: 'TodoApp',
+    'A premium, cinematic task management application with beautiful animations and dark mode.',
+  keywords: ['todo', 'tasks', 'productivity', 'task management', 'dark mode', 'premium'],
+  authors: [{ name: 'Usama Muzammil' }],
+  creator: 'Usama Muzammil',
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#EC4899',
+  themeColor: '#6366F1',
 };
 
 export default function RootLayout({

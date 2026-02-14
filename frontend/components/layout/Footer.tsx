@@ -68,7 +68,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="mt-6 sm:mt-8 pt-6 sm:pt-8 border-t border-gray-border dark:border-dark-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-secondary dark:text-gray-400">
-            &copy; {currentYear} TodoApp. All rights reserved.
+            &copy; {currentYear} Usama Muzammil. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             {/* Social Links */}

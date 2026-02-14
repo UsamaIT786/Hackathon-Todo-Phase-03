@@ -11,62 +11,63 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#EC4899',
-          light: '#F472B6',
-          dark: '#DB2777',
-          glow: 'rgba(236, 72, 153, 0.4)',
+          DEFAULT: '#6366F1', // Indigo 500
+          light: '#818CF8',   // Indigo 400
+          dark: '#4338CA',    // Indigo 700
+          glow: 'rgba(99, 102, 241, 0.4)',
         },
         secondary: {
-          DEFAULT: '#8B5CF6',
-          light: '#A78BFA',
-          dark: '#7C3AED',
-          glow: 'rgba(139, 92, 246, 0.4)',
+          DEFAULT: '#10B981', // Emerald 500
+          light: '#34D399',   // Emerald 400
+          dark: '#059669',    // Emerald 600
+          glow: 'rgba(16, 185, 129, 0.4)',
         },
         accent: {
-          DEFAULT: '#06B6D4',
-          light: '#22D3EE',
-          dark: '#0891B2',
+          DEFAULT: '#F59E0B', // Amber 500 (Gold)
+          light: '#FBBF24',   // Amber 400
+          dark: '#D97706',    // Amber 600
         },
         dark: {
-          DEFAULT: '#000000',
-          50: '#0a0a0a',
-          100: '#111111',
-          200: '#1a1a1a',
-          300: '#222222',
-          400: '#2a2a2a',
-          500: '#333333',
-          card: '#111111',
-          border: '#2a2a2a',
+          DEFAULT: '#030712', // Gray 950 (Rich Black)
+          50: '#111827',      // Gray 900
+          100: '#1F2937',     // Gray 800
+          200: '#374151',     // Gray 700
+          300: '#4B5563',     // Gray 600
+          400: '#6B7280',     // Gray 500
+          500: '#9CA3AF',     // Gray 400
+          card: '#111827',    // Gray 900
+          border: '#374151',  // Gray 700
         },
         light: {
           DEFAULT: '#FFFFFF',
-          100: '#FAFAFA',
-          200: '#F5F5F5',
-          300: '#E5E5E5',
+          100: '#F9FAFB',     // Gray 50
+          200: '#F3F4F6',     // Gray 100
+          300: '#E5E7EB',     // Gray 200
           card: '#FFFFFF',
-          border: '#E5E5E5',
-        },
-        // Keep gray colors for text
-        gray: {
-          primary: '#1F2937',
-          secondary: '#6B7280',
           border: '#E5E7EB',
+        },
+        // Keep gray colors for text, but refined
+        gray: {
+          primary: '#111827',   // Gray 900
+          secondary: '#4B5563', // Gray 600
+          border: '#E5E7EB',    // Gray 200
         },
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-cinematic': 'linear-gradient(135deg, #0F0F0F 0%, #1A1A2E 25%, #16213E 50%, #0F3460 75%, #1A1A2E 100%)',
-        'gradient-pink-purple': 'linear-gradient(135deg, #EC4899 0%, #8B5CF6 100%)',
-        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(236, 72, 153, 0.3) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.3) 0px, transparent 50%), radial-gradient(at 0% 50%, rgba(6, 182, 212, 0.2) 0px, transparent 50%)',
+        'gradient-cinematic': 'linear-gradient(135deg, #030712 0%, #111827 25%, #1F2937 50%, #111827 75%, #030712 100%)',
+         // New Premium Gradient: Indigo to Emerald
+        'gradient-pink-purple': 'linear-gradient(135deg, #6366F1 0%, #10B981 100%)',
+        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(99, 102, 241, 0.3) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(16, 185, 129, 0.3) 0px, transparent 50%), radial-gradient(at 0% 50%, rgba(245, 158, 11, 0.2) 0px, transparent 50%)',
       },
       boxShadow: {
-        'card': '0 4px 20px rgba(0, 0, 0, 0.1)',
-        'card-hover': '0 8px 30px rgba(0, 0, 0, 0.15)',
-        'card-dark': '0 4px 20px rgba(0, 0, 0, 0.5)',
-        'glow-pink': '0 0 30px rgba(236, 72, 153, 0.5)',
-        'glow-purple': '0 0 30px rgba(139, 92, 246, 0.5)',
-        'neon': '0 0 5px #EC4899, 0 0 20px #EC4899',
-        'neon-purple': '0 0 5px #8B5CF6, 0 0 20px #8B5CF6',
+        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+        'card-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+        'card-dark': '0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3)',
+        'glow-pink': '0 0 20px rgba(99, 102, 241, 0.5)', // Renamed logic to Indigo
+        'glow-purple': '0 0 20px rgba(16, 185, 129, 0.5)', // Renamed logic to Emerald
+        'neon': '0 0 5px #6366F1, 0 0 20px #6366F1',
+        'neon-purple': '0 0 5px #10B981, 0 0 20px #10B981',
       },
       animation: {
         'shimmer': 'shimmer 2s infinite',
